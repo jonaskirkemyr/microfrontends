@@ -1,6 +1,7 @@
 {
   "name": "Micro frontends",
   "workspaces": [
+    "bootstrap",
     "music",
     "welcome"
   ],
