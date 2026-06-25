@@ -1,6 +1,9 @@
 {
-  "name":"Micro frontends",
-  "workspaces":["music","welcome"],
+  "name": "Micro frontends",
+  "workspaces": [
+    "music",
+    "welcome"
+  ],
   "scripts": {
     "lint": "biome lint --write",
     "format": "biome format --write",
