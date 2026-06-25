@@ -1,14 +1,16 @@
-import { Welcome } from "../welcome/welcome";
 import type { Route } from "./+types/home";
 
-// biome-ignore lint/correctness/noEmptyPattern: keep for documentation
-export function meta({}: Route.MetaArgs) {
+export function meta(_: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "Music" },
+    { name: "description", content: "The music micro frontend" },
   ];
 }
 
 export default function Home() {
-  return <Welcome />;
+  return (
+    <main>
+      <h1>Hello World — Music</h1>
+    </main>
+  );
 }
