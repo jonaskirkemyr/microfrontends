@@ -5,8 +5,12 @@
     "welcome"
   ],
   "scripts": {
+    "typegen": "npm run typegen --workspaces --if-present",
+    "prelint": "npm run typegen",
     "lint": "biome lint --write",
+    "preformat": "npm run typegen",
     "format": "biome format --write",
+    "precheck": "npm run typegen",
     "check": "biome check --write"
   },
   "devDependencies": {
